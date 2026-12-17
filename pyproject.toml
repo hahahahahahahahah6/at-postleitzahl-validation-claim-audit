@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "at-postleitzahl-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Austria postal code documentation against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+at-postleitzahl-validation-claim-audit = "at_postleitzahl_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/at-postleitzahl-validation-claim-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
